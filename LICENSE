@@ -1,0 +1,200 @@
+PROPRIETARY LICENSE AGREEMENT
+
+Event Planning Simulator
+Copyright (c) 2026 Ary HH. All Rights Reserved.
+
+================================================================================
+
+IMPORTANT - READ CAREFULLY:
+
+This software and associated documentation files (the "Software") are 
+proprietary and confidential to Ary HH ("Owner"). This license agreement 
+("Agreement") is a legal agreement between you (either an individual or a 
+single entity) and the Owner for the use of the Software.
+
+By downloading, installing, copying, or otherwise using the Software, you 
+agree to be bound by the terms of this Agreement. If you do not agree to the 
+terms of this Agreement, do not use the Software.
+
+================================================================================
+
+1. LICENSE GRANT
+
+Subject to the terms and conditions of this Agreement, the Owner grants you 
+a limited, non-exclusive, non-transferable, revocable license to use the 
+Software solely for:
+
+   a) Personal, non-commercial use for event planning simulation purposes
+   b) Educational purposes with proper attribution
+   c) Evaluation purposes for a period of 14 days (Free Trial)
+
+2. RESTRICTIONS
+
+You may NOT:
+
+   a) Copy, modify, adapt, translate, reverse engineer, decompile, or 
+      disassemble the Software or any part thereof
+   
+   b) Create derivative works based on the Software
+   
+   c) Distribute, sublicense, lease, rent, loan, or otherwise transfer the 
+      Software to any third party
+   
+   d) Remove, alter, or obscure any proprietary notices (including copyright 
+      and trademark notices) on the Software
+   
+   e) Use the Software for any commercial purpose without obtaining a 
+      Commercial License from the Owner
+   
+   f) Redistribute the Software in source or binary form
+   
+   g) Make the Software available on any network or hosting service
+   
+   h) Use the Software to develop competing products or services
+
+3. COMMERCIAL USE
+
+For commercial use, integration into other products, or distribution rights, 
+you must contact the Owner to obtain a separate Commercial License Agreement.
+
+Contact: aryhharyanto@proton.me
+
+4. INTELLECTUAL PROPERTY
+
+The Software is protected by copyright laws and international copyright 
+treaties, as well as other intellectual property laws and treaties. The 
+Owner retains all rights, title, and interest in and to the Software, 
+including all copyrights, patents, trade secrets, trademarks, and other 
+intellectual property rights.
+
+5. PREMIUM FEATURES
+
+Certain features of the Software ("Premium Features") require a paid 
+subscription. Premium Features include but are not limited to:
+
+   - What-If Scenario Simulation
+   - Budget Optimization (PuLP)
+   - PDF Export
+   - API Access (when available)
+
+Access to Premium Features is granted only upon valid payment and verification.
+
+6. PAYMENT TERMS
+
+   a) Free Trial: 14 days from first use
+   b) Premium Subscription: $10 USD (or equivalent in IDR)
+   c) Payment Methods: PayPal, Visa/Mastercard, QRIS
+   d) No refunds after verification code is issued
+   e) Subscription is non-transferable
+
+7. DATA AND PRIVACY
+
+   a) The Software may collect anonymous usage statistics for improvement 
+      purposes
+   
+   b) User simulation data is not shared with third parties
+   
+   c) Payment information is processed through third-party payment providers
+   
+   d) The Owner respects user privacy and complies with applicable data 
+      protection laws
+
+8. DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+THE OWNER DOES NOT WARRANT THAT:
+
+   a) The Software will meet your requirements
+   b) The operation of the Software will be uninterrupted or error-free
+   c) Defects in the Software will be corrected
+   d) The Software or its results are accurate or reliable
+   e) The Software will generate profitable events
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, 
+OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES 
+FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS 
+INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR 
+INABILITY TO USE THE SOFTWARE, EVEN IF THE OWNER HAS BEEN ADVISED OF THE 
+POSSIBILITY OF SUCH DAMAGES.
+
+Some jurisdictions do not allow the limitation or exclusion of liability for 
+incidental or consequential damages, so the above limitation or exclusion may 
+not apply to you.
+
+10. SIMULATION DISCLAIMER
+
+THE SOFTWARE PROVIDES EVENT PLANNING SIMULATIONS BASED ON HISTORICAL DATA AND 
+STATISTICAL MODELS. RESULTS ARE ESTIMATES ONLY AND DO NOT GUARANTEE:
+
+   a) Actual event success or profitability
+   b) Accuracy of attendance predictions
+   c) Reliability of financial projections
+   d) Protection against external risks (pandemic, weather, regulations)
+
+USERS ARE STRONGLY ADVISED TO CONSULT WITH PROFESSIONAL EVENT MANAGEMENT 
+CONSULTANTS BEFORE MAKING FINAL BUSINESS DECISIONS.
+
+11. TERMINATION
+
+This license is effective until terminated. Your rights under this license 
+will terminate automatically without notice from the Owner if you fail to 
+comply with any term(s) of this Agreement.
+
+Upon termination, you must:
+
+   a) Cease all use of the Software
+   b) Destroy all copies of the Software in your possession
+   c) Remove the Software from all devices
+
+12. UPDATES AND MODIFICATIONS
+
+The Owner reserves the right to:
+
+   a) Update or modify the Software at any time
+   b) Change the terms of this Agreement
+   c) Discontinue support or features
+   d) Change pricing for Premium subscriptions
+
+Notice of changes will be provided through the Software interface or via 
+email to registered users.
+
+13. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the 
+laws of Indonesia, without regard to its conflict of law provisions.
+
+14. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between you and the Owner 
+relating to the Software and supersedes all prior or contemporaneous oral 
+or written communications, proposals, and representations with respect to 
+the Software.
+
+15. CONTACT INFORMATION
+
+For questions about this license, commercial licensing inquiries, or support:
+
+Owner: Ary HH
+Email: aryhharyanto@proton.me
+Project: Event Planning Simulator
+Website: [To be announced]
+
+================================================================================
+
+ACKNOWLEDGMENT
+
+BY USING THIS SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, 
+UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
+
+================================================================================
+
+Copyright (c) 2026 Ary HH
+All Rights Reserved.
+
+Last Updated: January 30, 2026
+Version: 1.0.0
